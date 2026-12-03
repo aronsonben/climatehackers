@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Boston &amp; New England Climate Data Directory | Climate Hackers</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="icon" href="greenleaf_nobkg_md.png" type="image/x-icon" />
+	<link href="https://fonts.googleapis.com/css2?family=Amaranth:ital,wght@0,400;0,700;1,400;1,700&family=Oxanium:wght@200..800&family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="index.css">
+	<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NVRKR2H4"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+	</script>
+</head>
+<body>
+	<div class="page">
+		<header class="site-header">
+			<a href="/" style="text-decoration: none;"><img class="site-logo" src="LogoNoText.png" alt=""></a>
+			<a href="/" style="text-decoration: none;"><h1 class="site-name amaranth-bold-italic" style="filter: drop-shadow(3px -1px 0px rgba(0,0,0,0.3)); letter-spacing: 0.1rem;">Climate Hackers</h1></a>
+		</header>
+
+		<div class="layout">
+			<nav class="sidebar" aria-label="Climate data directory">
+				<ul>
+					<li><a href="hack01.html">Back to Hack 001</a></li>
+					<li><a href="#legend">Legend</a></li>
+					<li><a href="#boston">1. Boston</a></li>
+					<li><a href="#massgis">2. Massachusetts GIS</a></li>
+					<li><a href="#energy">3. Energy &amp; utilities</a></li>
+					<li><a href="#justice">4. Justice &amp; health</a></li>
+					<li><a href="#air">5. Air quality</a></li>
+					<li><a href="#water">6. Water</a></li>
+					<li><a href="#flooding">7. Flooding &amp; SLR</a></li>
+					<li><a href="#renewables">8. Renewables</a></li>
+					<li><a href="#buildings">9. Buildings</a></li>
+					<li><a href="#waste">10. Waste</a></li>
+					<li><a href="#transportation">11. Transportation</a></li>
+					<li><a href="#agriculture">12. Agriculture</a></li>
+					<li><a href="#portals">13. Regional portals</a></li>
+					<li><a href="#research">14. Research</a></li>
+					<li><a href="#national">15. National &amp; global</a></li>
+					<li><a href="#shortlist">Shortlist</a></li>
+					<li><a href="#concepts">Project concepts</a></li>
+					<li><a href="#tools">Tools</a></li>
+					<li><a href="#recommendation">Recommendation</a></li>
+				</ul>
+			</nav>
+
+			<main>
+				<h1 class="main-title amaranth-bold">
+					<img src="/greenleaf_nobkg_md.png" alt="">
+					The Boston &amp; New England Climate Data Directory
+				</h1>
+				<p><em>An <b>AI-aided</b> collection of open datasets, APIs, GIS layers, and public data sources for climate hackers.</em></p>
+				<p>There is a <em>lot</em> of interesting data available in Massachusetts and New England. Enough to support projects in energy, environmental justice, urban planning, biodiversity, public infrastructure, transportation, water systems, and climate resilience.</p>
+				<p>For your hackathon, approach this as a collection of potential building blocks for small, achievable projects rather than just a directory of environmental statistics.</p>
+				<p>It is organized into 15 categories, prioritizing:</p>
+				<ul>
+					<li>Boston and Greater Boston datasets.</li>
+					<li>Massachusetts state datasets.</li>
+					<li>New England regional datasets.</li>
+					<li>Federal datasets that can be filtered geographically.</li>
+					<li>APIs and programmatic access where available.</li>
+					<li>Data that could support interesting applications, visualizations, maps, or community tools.</li>
+				</ul>
+
+				<section id="legend">
+					<h2>Legend</h2>
+					<ul>
+						<li>🟢 Particularly interesting for a hackathon.</li>
+						<li>🗺️ Geospatial data (GIS, shapefiles, GeoJSON, ArcGIS).</li>
+						<li>🔌 API or programmatic access.</li>
+						<li>📊 Downloadable tabular data (CSV, XLSX, etc.).</li>
+					</ul>
+				</section>
+
+				<section id="boston">
+					<h2>1. Boston-specific climate &amp; environmental data</h2>
+					<p>Start here. These are some of the most immediately useful datasets for projects focused on Boston.</p>
+
+					<h3>City of Boston — Analyze Boston</h3>
+					<p><a href="https://data.boston.gov/" target="_blank" rel="noopener">Analyze Boston Open Data Portal</a></p>
+					<p>Boston's official open data portal. It uses CKAN and has a public API.</p>
+					<p>Some particularly interesting datasets:</p>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Dataset</th><th>What it contains</th><th>Potential project</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>🟢 Greenhouse Gas Emissions</td><td>Annual citywide GHG emissions by sector and fuel</td><td>Emissions dashboard</td></tr>
+							<tr><td>🟢 Municipal Building Energy Reporting</td><td>Energy use of municipal buildings</td><td>Building efficiency analysis</td></tr>
+							<tr><td>🟢 Climate Ready Boston Sea Level Rise</td><td>Sea-level-rise inundation scenarios</td><td>Neighborhood flood explorer</td></tr>
+							<tr><td>🟢 Urban Tree Canopy</td><td>Tree canopy coverage</td><td>Environmental equity mapping</td></tr>
+							<tr><td>🟢 Street Trees</td><td>Tree locations and attributes</td><td>Tree maintenance / planting app</td></tr>
+							<tr><td>🟢 Open Space</td><td>Parks, conservation areas, recreation</td><td>Green space accessibility</td></tr>
+							<tr><td>🗺️ Impervious Surfaces</td><td>Surfaces that prevent water infiltration</td><td>Stormwater vulnerability</td></tr>
+							<tr><td>🗺️ Hydrography</td><td>Rivers, streams, and water features</td><td>Watershed visualization</td></tr>
+							<tr><td>🟢 Building Energy / BERDO</td><td>Building emissions and energy reporting</td><td>Building decarbonization</td></tr>
+							<tr><td>🗺️ Boston Parcels</td><td>Individual property boundaries</td><td>Building-level climate analysis</td></tr>
+							<tr><td>🗺️ Zoning Districts</td><td>Zoning and land use restrictions</td><td>Urban development analysis</td></tr>
+							<tr><td>📊 Building Permits</td><td>Construction and renovation permits</td><td>Electrification / development tracking</td></tr>
+							<tr><td>📊 Waste Collection</td><td>City waste-related information</td><td>Waste optimization</td></tr>
+							<tr><td>🗺️ Flood Hazard Areas</td><td>Flood risk and related geography</td><td>Flood risk mapping</td></tr>
+						</tbody>
+					</table>
+					<p>The portal contains hundreds of datasets, so these are starting points rather than an exhaustive inventory.</p>
+					<p><b>Additional resource:</b> Boston's Environment and Energy ArcGIS service exposes layers including municipal building energy reporting, hydrography, open space, and impervious surfaces.</p>
+					<p><a href="https://gisportal.boston.gov/arcgis/rest/services/EnvironmentEnergy/OpenData/MapServer" target="_blank" rel="noopener">Boston Environment &amp; Energy ArcGIS REST Service</a></p>
+					<p>A couple of particularly interesting datasets:</p>
+					<ul>
+						<li><a href="https://data.boston.gov/" target="_blank" rel="noopener">Boston Greenhouse Gas Emissions</a></li>
+						<li><a href="https://www.boston.gov/departments/environment/boston-community-energy-study" target="_blank" rel="noopener">Boston Community Energy Study</a></li>
+					</ul>
+					<p>The Community Energy Study is especially interesting: it contains modeled building-level energy demand, including hourly estimates for heating, cooling, lighting, hot water, and plug loads.</p>
+
+					<h3>Cambridge Open Data</h3>
+					<p><a href="https://data.cambridgema.gov/" target="_blank" rel="noopener">Cambridge Open Data</a></p>
+					<p>Cambridge has a substantial open-data portal. Look for:</p>
+					<ul>
+						<li>Tree inventory.</li>
+						<li>Urban forestry.</li>
+						<li>Parks and open space.</li>
+						<li>Buildings and property.</li>
+						<li>Energy and sustainability.</li>
+						<li>Stormwater infrastructure.</li>
+						<li>Transportation and bicycle infrastructure.</li>
+						<li>Environmental health.</li>
+						<li>Land use and zoning.</li>
+					</ul>
+
+					<h3>Somerville Open Data</h3>
+					<p><a href="https://data.somervillema.gov/" target="_blank" rel="noopener">Somerville Open Data</a></p>
+					<p>Potentially useful for:</p>
+					<ul>
+						<li>Urban forestry.</li>
+						<li>Parks and open space.</li>
+						<li>Transportation infrastructure.</li>
+						<li>Property and buildings.</li>
+						<li>Sustainability initiatives.</li>
+						<li>Municipal infrastructure.</li>
+					</ul>
+
+					<h3>Boston-specific research datasets</h3>
+					<p>These are worth exploring outside the municipal portals.</p>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Dataset</th><th>Description</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>🟢 Boston Methane &amp; Ethane Observations</td><td>Atmospheric methane measurements from urban and boundary sites, 2012–2020</td></tr>
+							<tr><td>🟢 Boston Community Energy Study</td><td>Modeled hourly energy consumption for buildings</td></tr>
+							<tr><td>🟢 Boston GHG Inventory</td><td>Historical emissions inventories</td></tr>
+							<tr><td>Boston Atlas</td><td>Neighborhood-level demographic, environmental, and urban data</td></tr>
+							<tr><td>Boston Area Research Initiative</td><td>Research datasets about Boston neighborhoods and urban systems</td></tr>
+						</tbody>
+					</table>
+					<p>Resources:</p>
+					<ul>
+						<li><a href="https://dataverse.harvard.edu/" target="_blank" rel="noopener">Boston Area Research Initiative Data Portal</a></li>
+						<li><a href="https://www.bostonatlas.com/" target="_blank" rel="noopener">Boston Atlas</a></li>
+						<li><a href="https://gis.harvard.edu/public-data-resources" target="_blank" rel="noopener">Harvard Public Data Resources</a></li>
+					</ul>
+				</section>
+
+				<section id="massgis">
+					<h2>2. Massachusetts environmental &amp; GIS datasets</h2>
+					<p>This is probably the single most valuable category for your event.</p>
+
+					<h3>MassGIS — Massachusetts Geospatial Data</h3>
+					<p><a href="https://gis.data.mass.gov/" target="_blank" rel="noopener">MassGIS Data Hub</a></p>
+					<p><a href="https://www.mass.gov/info-details/massgis-data-layers" target="_blank" rel="noopener">Complete MassGIS Data Layer Catalog</a></p>
+					<p>MassGIS is the Commonwealth's central geospatial data repository. It provides downloadable shapefiles, geodatabases, imagery, and web services. Here are some of the more interesting datasets.</p>
+
+					<h4>Land, forests &amp; biodiversity</h4>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Dataset</th><th>Description</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>🟢 BioMap</td><td>Conservation priorities and important biodiversity habitats</td></tr>
+							<tr><td>🟢 Priority Habitats of Rare Species</td><td>Locations of protected rare-species habitat</td></tr>
+							<tr><td>🟢 Estimated Habitats of Rare Wildlife</td><td>Potential wildlife habitat</td></tr>
+							<tr><td>🟢 Certified Vernal Pools</td><td>Important seasonal aquatic ecosystems</td></tr>
+							<tr><td>🟢 Potential Vernal Pools</td><td>Potential seasonal aquatic ecosystems</td></tr>
+							<tr><td>Interior Forest</td><td>Forest areas relatively undisturbed by development</td></tr>
+							<tr><td>Natural Communities</td><td>Ecological community classifications</td></tr>
+							<tr><td>Land Cover / Land Use</td><td>Statewide land classification</td></tr>
+							<tr><td>Protected Open Space</td><td>Conservation lands and protected areas</td></tr>
+							<tr><td>Forest Stewardship Properties</td><td>Forest management areas</td></tr>
+							<tr><td>Areas of Critical Environmental Concern</td><td>Ecologically significant areas</td></tr>
+							<tr><td>Soils</td><td>Soil classifications and characteristics</td></tr>
+							<tr><td>Prime Forest Land</td><td>Important forest resources</td></tr>
+						</tbody>
+					</table>
+
+					<h4>Water &amp; hydrology</h4>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Dataset</th><th>Description</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>🟢 MassDEP Wetlands</td><td>Wetland boundaries</td></tr>
+							<tr><td>🟢 National Wetlands Inventory</td><td>Federal wetland and aquatic habitat data</td></tr>
+							<tr><td>🟢 Major Watersheds</td><td>Watershed boundaries</td></tr>
+							<tr><td>🟢 Drainage Sub-basins</td><td>Smaller hydrological catchments</td></tr>
+							<tr><td>🟢 Aquifers</td><td>Groundwater resources</td></tr>
+							<tr><td>Surface Water Supply Watersheds</td><td>Drinking water source areas</td></tr>
+							<tr><td>Public Water Supplies</td><td>Public drinking water infrastructure</td></tr>
+							<tr><td>Stream-Gaging Stations</td><td>Locations of stream monitoring stations</td></tr>
+							<tr><td>Water Quality Monitoring Stations</td><td>Water monitoring locations</td></tr>
+							<tr><td>Hydrography</td><td>Rivers, streams, lakes, and other water features</td></tr>
+							<tr><td>Dams</td><td>Dam locations</td></tr>
+							<tr><td>Coldwater Fisheries Resources</td><td>Coldwater fish habitat</td></tr>
+						</tbody>
+					</table>
+
+					<h4>Coastal &amp; marine</h4>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Dataset</th><th>Description</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>🟢 NOAA Sea Level Rise</td><td>Sea-level-rise projections</td></tr>
+							<tr><td>🟢 Hurricane Surge Inundation Zones</td><td>Coastal storm surge risk</td></tr>
+							<tr><td>🟢 Hurricane Evacuation Zones</td><td>Evacuation planning areas</td></tr>
+							<tr><td>🟢 Coastal Barrier Resource Units</td><td>Protected coastal barrier areas</td></tr>
+							<tr><td>Bathymetry of Gulf of Maine</td><td>Ocean floor depth</td></tr>
+							<tr><td>Eelgrass Mapping</td><td>Eelgrass habitat distribution</td></tr>
+							<tr><td>Designated Shellfish Growing Areas</td><td>Shellfish harvesting areas</td></tr>
+							<tr><td>Marine Beaches</td><td>Coastal beach locations</td></tr>
+							<tr><td>Tidelands Jurisdiction</td><td>Coastal public/private jurisdiction</td></tr>
+							<tr><td>Stellwagen Bank Marine Sanctuary</td><td>Marine protected area</td></tr>
+						</tbody>
+					</table>
+
+					<h4>Climate, terrain &amp; environmental infrastructure</h4>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Dataset</th><th>Description</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>🟢 Lidar Terrain Data</td><td>High-resolution elevation data</td></tr>
+							<tr><td>🟢 Impervious Surface</td><td>Land that prevents water infiltration</td></tr>
+							<tr><td>🟢 Modeled Wind Speed</td><td>Wind resource potential</td></tr>
+							<tr><td>Wind Power Density</td><td>Wind energy resource estimates</td></tr>
+							<tr><td>Aerial Imagery</td><td>Multiple historical imagery vintages</td></tr>
+							<tr><td>Digital Terrain Models</td><td>Terrain elevation models</td></tr>
+							<tr><td>Contours</td><td>Elevation contour datasets</td></tr>
+							<tr><td>MassDEP Hazardous Material Sites</td><td>Contaminated sites</td></tr>
+							<tr><td>Underground Storage Tanks</td><td>Underground tank locations</td></tr>
+							<tr><td>Solid Waste Disposal</td><td>Waste facilities</td></tr>
+							<tr><td>Major Environmental Facilities</td><td>Regulated environmental facilities</td></tr>
+						</tbody>
+					</table>
+
+					<p><b>Why this is valuable:</b> You can combine these datasets to build surprisingly sophisticated applications without collecting any original data.</p>
+					<p>For example:</p>
+					<ul>
+						<li>Overlay tree canopy with environmental justice populations.</li>
+						<li>Identify neighborhoods with high impervious surface coverage and flood exposure.</li>
+						<li>Map biodiversity habitats against development pressure.</li>
+						<li>Identify areas with good wind or solar potential.</li>
+						<li>Find neighborhoods with limited access to protected green space.</li>
+					</ul>
+				</section>
+
+				<section id="energy">
+					<h2>3. Massachusetts energy &amp; utility datasets</h2>
+					<p>This is another especially rich area.</p>
+
+					<h3>Massachusetts Department of Energy Resources (DOER)</h3>
+					<p><a href="https://www.mass.gov/massachusetts-energy-data" target="_blank" rel="noopener">Massachusetts Energy Data Hub</a></p>
+					<p>This is the main starting point for Massachusetts energy statistics.</p>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Dataset</th><th>Description</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>🟢 Electric Customer Migration</td><td>Customers switching electricity suppliers</td></tr>
+							<tr><td>🟢 Renewable Energy Generation</td><td>Renewable energy production</td></tr>
+							<tr><td>🟢 Household Heating Costs</td><td>Residential heating expenses</td></tr>
+							<tr><td>🟢 Clean Energy Rankings</td><td>Municipal clean energy progress</td></tr>
+							<tr><td>🟢 RGGI Auction Proceeds</td><td>Regional carbon auction revenue</td></tr>
+							<tr><td>🟢 RGGI Investments</td><td>How carbon auction funds are spent</td></tr>
+							<tr><td>🟢 Distributed Generation</td><td>Distributed energy resources</td></tr>
+							<tr><td>🟢 Utility Service Territories</td><td>Electric and gas utility coverage</td></tr>
+							<tr><td>Leading by Example</td><td>Energy use and emissions from state buildings</td></tr>
+							<tr><td>Massachusetts Clean Cities</td><td>Alternative transportation and fuel data</td></tr>
+							<tr><td>Electric and Gas Customer Choice</td><td>Utility supplier and customer information</td></tr>
+							<tr><td>Global Warming Solutions Dashboard</td><td>State climate progress indicators</td></tr>
+						</tbody>
+					</table>
+
+					<h3>ISO New England — Electricity Grid Data</h3>
+					<p><a href="https://www.iso-ne.com/isoexpress/" target="_blank" rel="noopener">ISO New England</a></p>
+					<p>One of the most interesting resources for an energy-focused hackathon. ISO-NE operates the regional electricity grid. Its data can help you understand how electricity is generated, consumed, priced, and distributed throughout New England.</p>
+					<p>Explore:</p>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Dataset</th><th>Description</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>🟢 Real-Time Electricity Demand</td><td>Current regional electricity consumption</td></tr>
+							<tr><td>🟢 Electricity Generation Mix</td><td>Generation by energy source</td></tr>
+							<tr><td>🟢 Wholesale Electricity Prices</td><td>Locational marginal electricity prices</td></tr>
+							<tr><td>🟢 Grid Generation Forecast</td><td>Expected electricity generation</td></tr>
+							<tr><td>🟢 Load Forecasts</td><td>Expected electricity demand</td></tr>
+							<tr><td>🟢 Renewable Generation</td><td>Wind and solar generation</td></tr>
+							<tr><td>🟢 System Peak Demand</td><td>Historical peak electricity demand</td></tr>
+							<tr><td>Transmission Outages</td><td>Grid transmission availability</td></tr>
+							<tr><td>Capacity Market Data</td><td>Regional generation capacity</td></tr>
+							<tr><td>Interconnection Queue</td><td>Proposed new generation and storage projects</td></tr>
+							<tr><td>Power Grid Profiles</td><td>Regional electricity system characteristics</td></tr>
+						</tbody>
+					</table>
+					<p>Two useful entry points:</p>
+					<ul>
+						<li><a href="https://www.iso-ne.com/isoexpress/" target="_blank" rel="noopener">ISO Express</a></li>
+						<li><a href="https://www.iso-ne.com/participate/support/faq/data-reports" target="_blank" rel="noopener">ISO New England Data &amp; Reports</a></li>
+					</ul>
+					<p><b>Hackathon idea:</b> Build an interactive New England electricity dashboard that tracks real-time demand, renewable penetration, and wholesale prices.</p>
+
+					<h3>EIA — Energy Information Administration</h3>
+					<p><a href="https://www.eia.gov/opendata/" target="_blank" rel="noopener">EIA Open Data API</a></p>
+					<p>Federal energy statistics, with excellent geographic coverage. Explore:</p>
+					<ul>
+						<li>State electricity generation.</li>
+						<li>Electricity consumption.</li>
+						<li>Natural gas consumption.</li>
+						<li>Petroleum consumption.</li>
+						<li>Energy prices.</li>
+						<li>Utility-scale solar installations.</li>
+						<li>Wind installations.</li>
+						<li>Electricity imports and exports.</li>
+						<li>Power plant generation.</li>
+						<li>Power plant emissions.</li>
+						<li>Residential energy consumption.</li>
+						<li>Energy production by fuel type.</li>
+					</ul>
+					<p>Useful resources:</p>
+					<ul>
+						<li><a href="https://www.eia.gov/dashboard/" target="_blank" rel="noopener">New England Energy Dashboard</a></li>
+						<li><a href="https://www.eia.gov/electricity/data/browser/" target="_blank" rel="noopener">Electricity Data Browser</a></li>
+						<li><a href="https://www.eia.gov/opendata/documentation.php" target="_blank" rel="noopener">EIA API Documentation</a></li>
+					</ul>
+
+					<h3>Mass Save</h3>
+					<p><a href="https://www.masssave.com/en/about-us/reports-and-data" target="_blank" rel="noopener">Mass Save Data &amp; Reports</a></p>
+					<p>Massachusetts' energy efficiency programs publish information about:</p>
+					<ul>
+						<li>Residential energy efficiency.</li>
+						<li>Commercial energy efficiency.</li>
+						<li>Heating and cooling electrification.</li>
+						<li>Heat pump adoption.</li>
+						<li>Energy savings.</li>
+						<li>Rebates and incentives.</li>
+						<li>Energy efficiency program participation.</li>
+					</ul>
+					<p>Some of this information is published in reports rather than easily accessible raw datasets. Still worth exploring.</p>
+
+					<h3>Regional Greenhouse Gas Initiative (RGGI)</h3>
+					<p><a href="https://www.rggi.org/auctions/auction-results" target="_blank" rel="noopener">RGGI Data &amp; Reports</a></p>
+					<p>A regional carbon cap-and-trade program covering several northeastern states. Available information includes:</p>
+					<ul>
+						<li>Carbon allowance auction results.</li>
+						<li>Allowance prices.</li>
+						<li>Emissions budgets.</li>
+						<li>Power plant emissions.</li>
+						<li>Auction proceeds.</li>
+						<li>State investment of proceeds.</li>
+					</ul>
+					<p>This could support an interesting project mapping where carbon revenue is generated and where it gets invested.</p>
+
+					<h3>Massachusetts Department of Public Utilities</h3>
+					<p><a href="https://www.mass.gov/orgs/department-of-public-utilities" target="_blank" rel="noopener">Massachusetts DPU</a></p>
+					<p>Potentially useful information:</p>
+					<ul>
+						<li>Electric utility rates.</li>
+						<li>Gas utility rates.</li>
+						<li>Utility service territories.</li>
+						<li>Utility infrastructure.</li>
+						<li>Energy company filings.</li>
+						<li>Grid modernization plans.</li>
+						<li>Rate cases.</li>
+						<li>Utility reliability information.</li>
+						<li>Distributed generation proceedings.</li>
+					</ul>
+					<p>Much of the information is available through regulatory filings and documents rather than convenient APIs.</p>
+					<p><b>Bonus:</b> <a href="https://bostonenergyatlas.org/" target="_blank" rel="noopener">Boston Energy Atlas</a> is a particularly interesting newer project that brings together Boston utility, building, regulatory, and energy information into a searchable open-data resource.</p>
+				</section>
+
+				<section id="justice">
+					<h2>4. Environmental justice &amp; public health</h2>
+					<p>This is a particularly promising area for hackathon projects because environmental conditions and social vulnerability can be analyzed together.</p>
+
+					<h3>Massachusetts environmental data</h3>
+					<p><a href="https://eeaonline.eea.state.ma.us/portal/" target="_blank" rel="noopener">Massachusetts Environmental Data Portal</a></p>
+					<p>Searchable environmental data covering:</p>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Dataset</th><th>Description</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>🟢 Contaminated Properties</td><td>Hazardous waste sites and contaminated land</td></tr>
+							<tr><td>🟢 Reportable Releases</td><td>Oil and hazardous material releases</td></tr>
+							<tr><td>🟢 Air Quality</td><td>Air monitoring and pollutant information</td></tr>
+							<tr><td>🟢 Drinking Water Quality</td><td>Public drinking water testing</td></tr>
+							<tr><td>🟢 Lead &amp; Copper in Schools</td><td>School and childcare drinking water results</td></tr>
+							<tr><td>🟢 Wastewater Facilities</td><td>NPDES facilities and permits</td></tr>
+							<tr><td>Environmental Enforcement</td><td>Environmental violations and enforcement</td></tr>
+							<tr><td>Environmental Inspections</td><td>Facility inspections</td></tr>
+							<tr><td>Asbestos Projects</td><td>Asbestos removal projects</td></tr>
+							<tr><td>Wetlands Notices of Intent</td><td>Proposed wetlands-related projects</td></tr>
+						</tbody>
+					</table>
+					<p>The portal is especially useful for locating environmental hazards and regulated facilities.</p>
+
+					<h3>EPA Environmental Data</h3>
+					<p><a href="https://www.epa.gov/enviro/data-downloads" target="_blank" rel="noopener">EPA Environmental Data &amp; Downloads</a></p>
+					<p>This is a huge resource.</p>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Dataset</th><th>Description</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>🟢 EJScreen</td><td>Environmental justice and demographic indicators</td></tr>
+							<tr><td>🟢 Toxics Release Inventory (TRI)</td><td>Toxic chemical releases from industrial facilities</td></tr>
+							<tr><td>🟢 Air Quality System (AQS)</td><td>Air quality monitoring</td></tr>
+							<tr><td>🟢 AirToxScreen</td><td>Air toxics exposure estimates</td></tr>
+							<tr><td>🟢 ECHO</td><td>Environmental compliance and enforcement</td></tr>
+							<tr><td>🟢 Facility Registry Service</td><td>Locations of regulated facilities</td></tr>
+							<tr><td>🟢 Superfund Sites</td><td>Hazardous waste cleanup sites</td></tr>
+							<tr><td>🟢 Greenhouse Gas Reporting Program</td><td>Industrial GHG emissions</td></tr>
+							<tr><td>Safe Drinking Water Information System</td><td>Drinking water system information</td></tr>
+							<tr><td>RadNet</td><td>Environmental radiation monitoring</td></tr>
+							<tr><td>Risk-Screening Environmental Indicators</td><td>Toxic exposure risk estimates</td></tr>
+							<tr><td>National Aquatic Resource Surveys</td><td>Aquatic ecosystem condition</td></tr>
+							<tr><td>Power Sector Data</td><td>Electricity generation and pollution</td></tr>
+						</tbody>
+					</table>
+					<p>Useful access points:</p>
+					<ul>
+						<li><a href="https://www.epa.gov/enviro/envirofacts-data-service-api" target="_blank" rel="noopener">EPA Envirofacts API</a></li>
+						<li><a href="https://www.epa.gov/aqs" target="_blank" rel="noopener">EPA Air Quality Data</a></li>
+						<li><a href="https://www.epa.gov/ejscreen" target="_blank" rel="noopener">EPA EJScreen</a></li>
+					</ul>
+					<p><b>Important:</b> EJScreen is useful for exploratory screening, but it should not be treated as a definitive measure of individual exposure or a legal determination of environmental injustice.</p>
+				</section>
+
+				<section id="air">
+					<h2>5. Air quality &amp; atmospheric data</h2>
+					<p>Great for real-time applications, pollution visualization, and environmental monitoring.</p>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Dataset / Source</th><th>What it provides</th><th>Access</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>🟢 EPA Air Quality System</td><td>Historical air pollution monitoring</td><td><a href="https://www.epa.gov/aqs" target="_blank" rel="noopener">EPA AQS</a></td></tr>
+							<tr><td>🟢 AirNow</td><td>Real-time air quality and AQI</td><td><a href="https://docs.airnowapi.org/" target="_blank" rel="noopener">AirNow API</a></td></tr>
+							<tr><td>🟢 NOAA Weather</td><td>Weather observations and forecasts</td><td><a href="https://www.weather.gov/documentation/services-web-api" target="_blank" rel="noopener">NOAA API</a></td></tr>
+							<tr><td>NOAA Climate Data Online</td><td>Historical climate observations</td><td><a href="https://www.ncei.noaa.gov/cdo-web/webservices/v2" target="_blank" rel="noopener">NOAA Climate API</a></td></tr>
+							<tr><td>PurpleAir</td><td>Community air quality sensors</td><td><a href="https://api.purpleair.com/" target="_blank" rel="noopener">PurpleAir API</a></td></tr>
+							<tr><td>OpenAQ</td><td>Global air quality measurements</td><td><a href="https://docs.openaq.org/" target="_blank" rel="noopener">OpenAQ API</a></td></tr>
+							<tr><td>NASA TEMPO</td><td>High-resolution atmospheric pollution observations over North America</td><td><a href="https://tempo.si.edu/" target="_blank" rel="noopener">NASA TEMPO</a></td></tr>
+							<tr><td>NOAA Climate at a Glance</td><td>Historical temperature and precipitation trends</td><td><a href="https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/" target="_blank" rel="noopener">NOAA Climate at a Glance</a></td></tr>
+						</tbody>
+					</table>
+					<p>Potential projects:</p>
+					<ul>
+						<li>Neighborhood air quality explorer.</li>
+						<li>Air pollution exposure by neighborhood.</li>
+						<li>Compare traffic density with air pollution.</li>
+						<li>Track air quality during heat waves.</li>
+						<li>Map industrial emissions and nearby residential populations.</li>
+					</ul>
+				</section>
+
+				<section id="water">
+					<h2>6. Water quality, watersheds &amp; wastewater</h2>
+					<p>New England has a substantial amount of publicly accessible water data.</p>
+
+					<h3>USGS Water Data</h3>
+					<p><a href="https://api.waterdata.usgs.gov/" target="_blank" rel="noopener">USGS Water Data APIs</a></p>
+					<p>One of my favorite resources for a hackathon. USGS operates hundreds of real-time monitoring stations throughout New England. Available measurements include:</p>
+					<ul>
+						<li>Streamflow.</li>
+						<li>Water levels.</li>
+						<li>Groundwater levels.</li>
+						<li>Water temperature.</li>
+						<li>Precipitation.</li>
+						<li>Water quality.</li>
+						<li>Conductivity.</li>
+						<li>Dissolved oxygen.</li>
+						<li>Turbidity.</li>
+					</ul>
+					<p>Regional resource: <a href="https://www.usgs.gov/centers/new-england-water-science-center/data" target="_blank" rel="noopener">USGS New England Water Science Center</a></p>
+
+					<h3>Additional water datasets</h3>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Source</th><th>Data</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>🟢 Water Quality Portal</td><td>Nationwide water quality observations</td></tr>
+							<tr><td>🟢 EPA WATERS</td><td>Waterways, watersheds, and water quality</td></tr>
+							<tr><td>🟢 National Hydrography Dataset</td><td>Rivers, streams, lakes, and drainage</td></tr>
+							<tr><td>🟢 MWRA</td><td>Boston-area drinking water and wastewater information</td></tr>
+							<tr><td>🟢 Charles River Watershed Association</td><td>Charles River monitoring and water quality</td></tr>
+							<tr><td>🟢 Mystic River Watershed Association</td><td>Mystic River monitoring and environmental information</td></tr>
+							<tr><td>NOAA</td><td>Ocean temperatures and coastal conditions</td></tr>
+							<tr><td>Massachusetts DCR</td><td>Reservoir and watershed information</td></tr>
+							<tr><td>MassDEP</td><td>Drinking water and wastewater compliance</td></tr>
+						</tbody>
+					</table>
+					<p>Links:</p>
+					<ul>
+						<li><a href="https://www.waterqualitydata.us/" target="_blank" rel="noopener">Water Quality Portal</a></li>
+						<li><a href="https://www.epa.gov/waterdata/waters-geospatial-data-downloads" target="_blank" rel="noopener">EPA WATERS GeoPlatform</a></li>
+						<li><a href="https://www.mwra.com/" target="_blank" rel="noopener">MWRA</a></li>
+						<li><a href="https://www.crwa.org/" target="_blank" rel="noopener">Charles River Watershed Association</a></li>
+						<li><a href="https://mysticriver.org/" target="_blank" rel="noopener">Mystic River Watershed Association</a></li>
+					</ul>
+					<p><b>Hackathon idea:</b> Build a real-time watershed dashboard that combines rainfall, streamflow, water quality, and combined sewer overflow information.</p>
+				</section>
+
+				<section id="flooding">
+					<h2>7. Flooding, sea-level rise &amp; climate resilience</h2>
+					<p>This category is particularly relevant to coastal New England.</p>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Dataset</th><th>Description</th><th>Source</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>🟢 FEMA National Flood Hazard Layer</td><td>Official flood hazard areas</td><td><a href="https://www.fema.gov/flood-maps" target="_blank" rel="noopener">FEMA Flood Maps</a></td></tr>
+							<tr><td>🟢 NOAA Sea Level Rise Viewer</td><td>Coastal inundation scenarios</td><td><a href="https://coast.noaa.gov/slr/" target="_blank" rel="noopener">NOAA SLR Viewer</a></td></tr>
+							<tr><td>🟢 NOAA Digital Coast</td><td>Coastal elevation, land cover, hazards</td><td><a href="https://coast.noaa.gov/digitalcoast/data/home.html" target="_blank" rel="noopener">Digital Coast Data</a></td></tr>
+							<tr><td>🟢 Climate Central</td><td>Coastal flood and climate risk</td><td><a href="https://www.climatecentral.org/" target="_blank" rel="noopener">Climate Central</a></td></tr>
+							<tr><td>🟢 First Street Foundation</td><td>Property-level climate risk information</td><td><a href="https://firststreet.org/" target="_blank" rel="noopener">First Street Foundation</a></td></tr>
+							<tr><td>MassGIS Lidar</td><td>High-resolution terrain elevation</td><td><a href="https://gis.data.mass.gov/" target="_blank" rel="noopener">MassGIS</a></td></tr>
+							<tr><td>USGS 3DEP</td><td>National elevation data</td><td><a href="https://www.usgs.gov/3d-elevation-program" target="_blank" rel="noopener">USGS 3DEP</a></td></tr>
+							<tr><td>NOAA Tides &amp; Currents</td><td>Tide gauges, water levels, currents</td><td><a href="https://tidesandcurrents.noaa.gov/" target="_blank" rel="noopener">NOAA Tides &amp; Currents</a></td></tr>
+						</tbody>
+					</table>
+					<p>Potential projects:</p>
+					<ul>
+						<li>Boston neighborhood flood vulnerability map.</li>
+						<li>Identify roads and critical infrastructure exposed to flooding.</li>
+						<li>Compare projected sea-level rise with population vulnerability.</li>
+						<li>Identify areas where green infrastructure could mitigate stormwater flooding.</li>
+						<li>Visualize coastal flood scenarios over time.</li>
+					</ul>
+				</section>
+
+				<section id="renewables">
+					<h2>8. Renewable energy &amp; distributed energy resources</h2>
+					<p>A lot of interesting work is possible here, particularly around solar adoption and electrification.</p>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Dataset</th><th>Description</th><th>Source</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>🟢 MassCEC Solar Data</td><td>Massachusetts solar market information</td><td><a href="https://www.masscec.com/" target="_blank" rel="noopener">MassCEC</a></td></tr>
+							<tr><td>🟢 EIA Electricity Data</td><td>Electricity generation and consumption</td><td><a href="https://www.eia.gov/opendata/" target="_blank" rel="noopener">EIA API</a></td></tr>
+							<tr><td>🟢 ISO-NE Generation Mix</td><td>Regional electricity generation by source</td><td><a href="https://www.iso-ne.com/isoexpress/" target="_blank" rel="noopener">ISO-NE</a></td></tr>
+							<tr><td>🟢 NREL Solar Resource Data</td><td>Solar radiation and potential</td><td><a href="https://www.nrel.gov/research/data-tools.html" target="_blank" rel="noopener">NREL Data &amp; Tools</a></td></tr>
+							<tr><td>🟢 NREL Wind Resource Data</td><td>Wind energy potential</td><td><a href="https://www.nrel.gov/grid/wind-toolkit.html" target="_blank" rel="noopener">Wind Toolkit</a></td></tr>
+							<tr><td>EIA Power Plants</td><td>Power plant locations and characteristics</td><td><a href="https://www.eia.gov/electricity/data.php" target="_blank" rel="noopener">EIA Electricity Data</a></td></tr>
+							<tr><td>Lawrence Berkeley National Laboratory</td><td>Distributed energy and building electrification research</td><td><a href="https://www.lbl.gov/" target="_blank" rel="noopener">LBNL Data Resources</a></td></tr>
+							<tr><td>OpenEI</td><td>Renewable energy and utility information</td><td><a href="https://openei.org/" target="_blank" rel="noopener">OpenEI</a></td></tr>
+						</tbody>
+					</table>
+					<p>Potential projects:</p>
+					<ul>
+						<li>Solar potential calculator for Boston rooftops.</li>
+						<li>Map solar installations by municipality.</li>
+						<li>Compare solar adoption with household income.</li>
+						<li>Identify neighborhoods with low renewable energy adoption.</li>
+						<li>Model how much rooftop solar could offset local electricity demand.</li>
+					</ul>
+				</section>
+
+				<section id="buildings">
+					<h2>9. Buildings, heating &amp; electrification</h2>
+					<p>This is a particularly interesting category given Massachusetts' building emissions and electrification goals.</p>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Dataset</th><th>Description</th><th>Source</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>🟢 Boston BERDO</td><td>Large-building emissions reporting</td><td><a href="https://www.boston.gov/departments/environment/building-emissions-reduction-and-disclosure-ordinance-berdo" target="_blank" rel="noopener">Boston BERDO</a></td></tr>
+							<tr><td>🟢 Boston Community Energy Study</td><td>Modeled hourly building energy use</td><td><a href="https://www.boston.gov/departments/environment/boston-community-energy-study" target="_blank" rel="noopener">Boston Community Energy Study</a></td></tr>
+							<tr><td>🟢 Mass Save</td><td>Energy efficiency and heat pump programs</td><td><a href="https://www.masssave.com/" target="_blank" rel="noopener">Mass Save</a></td></tr>
+							<tr><td>EIA Residential Energy Consumption Survey</td><td>Household energy consumption</td><td><a href="https://www.eia.gov/consumption/residential/" target="_blank" rel="noopener">RECS</a></td></tr>
+							<tr><td>DOE Building Performance Database</td><td>Building energy performance</td><td><a href="https://www.energy.gov/eere/buildings/building-performance-database-bpd" target="_blank" rel="noopener">DOE BPD</a></td></tr>
+							<tr><td>DOE ResStock</td><td>Residential building stock modeling</td><td><a href="https://www.nrel.gov/buildings/resstock.html" target="_blank" rel="noopener">ResStock</a></td></tr>
+							<tr><td>DOE ComStock</td><td>Commercial building stock modeling</td><td><a href="https://www.nrel.gov/buildings/comstock.html" target="_blank" rel="noopener">ComStock</a></td></tr>
+							<tr><td>NEEP</td><td>Cold-climate heat pump specifications and data</td><td><a href="https://neep.org/" target="_blank" rel="noopener">NEEP</a></td></tr>
+						</tbody>
+					</table>
+					<p>Potential projects:</p>
+					<ul>
+						<li>Heat pump adoption dashboard.</li>
+						<li>Estimate the cost of electrifying a home.</li>
+						<li>Identify buildings with high emissions.</li>
+						<li>Map building emissions against neighborhood demographics.</li>
+						<li>Estimate the carbon savings of replacing gas heating.</li>
+					</ul>
+				</section>
+
+				<section id="waste">
+					<h2>10. Waste, recycling &amp; circular economy</h2>
+					<p>An underexplored category with some interesting opportunities.</p>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Dataset</th><th>Description</th><th>Source</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>🟢 Massachusetts Solid Waste Data</td><td>Waste disposal and diversion</td><td><a href="https://www.mass.gov/orgs/massachusetts-department-of-environmental-protection" target="_blank" rel="noopener">MassDEP Waste &amp; Recycling</a></td></tr>
+							<tr><td>🟢 EPA Sustainable Materials Management</td><td>National waste statistics</td><td><a href="https://www.epa.gov/smm" target="_blank" rel="noopener">EPA SMM</a></td></tr>
+							<tr><td>EPA Recycling Infrastructure</td><td>Recycling facilities and infrastructure</td><td><a href="https://www.epa.gov/" target="_blank" rel="noopener">EPA</a></td></tr>
+							<tr><td>Boston Open Data</td><td>Municipal waste-related data</td><td><a href="https://data.boston.gov/" target="_blank" rel="noopener">Analyze Boston</a></td></tr>
+							<tr><td>US EPA TRI</td><td>Industrial waste and chemical releases</td><td><a href="https://www.epa.gov/triexplorer" target="_blank" rel="noopener">TRI Explorer</a></td></tr>
+							<tr><td>USDA Food Loss and Waste</td><td>Food waste research and statistics</td><td><a href="https://www.usda.gov/foodlossandwaste" target="_blank" rel="noopener">USDA Food Loss and Waste</a></td></tr>
+						</tbody>
+					</table>
+					<p>Potential projects:</p>
+					<ul>
+						<li>Map recycling and composting accessibility.</li>
+						<li>Identify food waste infrastructure gaps.</li>
+						<li>Compare waste generation by municipality.</li>
+						<li>Map industrial waste facilities.</li>
+						<li>Build a local reuse and repair resource map.</li>
+					</ul>
+				</section>
+
+				<section id="transportation">
+					<h2>11. Transportation &amp; mobility</h2>
+					<p>Transportation data is useful for projects involving emissions, accessibility, and urban planning.</p>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Dataset</th><th>Description</th><th>Source</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>🟢 MBTA V3 API</td><td>Real-time transit locations, routes, schedules</td><td><a href="https://api-v3.mbta.com/" target="_blank" rel="noopener">MBTA API</a></td></tr>
+							<tr><td>🟢 MBTA Ridership</td><td>Historical passenger counts</td><td><a href="https://www.mbta.com/performance-metrics/ridership-metrics" target="_blank" rel="noopener">MBTA Data &amp; Reports</a></td></tr>
+							<tr><td>MassDOT Open Data</td><td>Road infrastructure and transportation</td><td><a href="https://gis.massdot.state.ma.us/" target="_blank" rel="noopener">MassDOT GIS</a></td></tr>
+							<tr><td>Boston Bike Infrastructure</td><td>Bike lanes and cycling infrastructure</td><td><a href="https://data.boston.gov/" target="_blank" rel="noopener">Analyze Boston</a></td></tr>
+							<tr><td>Boston Traffic Data</td><td>Traffic and transportation information</td><td><a href="https://data.boston.gov/" target="_blank" rel="noopener">Analyze Boston</a></td></tr>
+							<tr><td>EPA Smart Location Database</td><td>Transportation accessibility and urban form</td><td><a href="https://www.epa.gov/smartgrowth/smart-location-mapping" target="_blank" rel="noopener">EPA Smart Location Database</a></td></tr>
+							<tr><td>NREL Alternative Fuel Stations</td><td>EV charging and alternative fuel infrastructure</td><td><a href="https://afdc.energy.gov/" target="_blank" rel="noopener">Alternative Fuels Data Center</a></td></tr>
+							<tr><td>USDOT National Transportation Atlas</td><td>National transportation infrastructure</td><td><a href="https://data.bts.gov/" target="_blank" rel="noopener">BTS Data Portal</a></td></tr>
+						</tbody>
+					</table>
+					<p>Potential projects:</p>
+					<ul>
+						<li>EV charging accessibility map.</li>
+						<li>Public transit accessibility versus car ownership.</li>
+						<li>Estimate transportation emissions by neighborhood.</li>
+						<li>Identify underserved neighborhoods for EV charging.</li>
+						<li>Compare bike infrastructure with transit accessibility.</li>
+					</ul>
+				</section>
+
+				<section id="agriculture">
+					<h2>12. Agriculture, food systems &amp; land use</h2>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Dataset</th><th>Description</th><th>Source</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>🟢 USDA Cropland Data Layer</td><td>Annual crop classification</td><td><a href="https://www.nass.usda.gov/Research_and_Science/Cropland/Release/" target="_blank" rel="noopener">USDA CDL</a></td></tr>
+							<tr><td>🟢 USDA Census of Agriculture</td><td>Farm statistics</td><td><a href="https://www.nass.usda.gov/AgCensus/" target="_blank" rel="noopener">USDA Census</a></td></tr>
+							<tr><td>USDA Food Access Research Atlas</td><td>Food access and food deserts</td><td><a href="https://www.ers.usda.gov/data-products/food-access-research-atlas/" target="_blank" rel="noopener">Food Access Atlas</a></td></tr>
+							<tr><td>USDA Soil Survey</td><td>Soil characteristics</td><td><a href="https://websoilsurvey.nrcs.usda.gov/" target="_blank" rel="noopener">Web Soil Survey</a></td></tr>
+							<tr><td>MassGIS Land Use</td><td>Massachusetts land classification</td><td><a href="https://gis.data.mass.gov/" target="_blank" rel="noopener">MassGIS</a></td></tr>
+							<tr><td>MassGIS Agricultural Preservation</td><td>Protected agricultural lands and conservation</td><td><a href="https://www.mass.gov/info-details/massgis-data-layers" target="_blank" rel="noopener">MassGIS Data Layers</a></td></tr>
+							<tr><td>Massachusetts Farm Data</td><td>Agricultural statistics and reports</td><td><a href="https://www.mass.gov/orgs/massachusetts-department-of-agricultural-resources" target="_blank" rel="noopener">Massachusetts Department of Agricultural Resources</a></td></tr>
+						</tbody>
+					</table>
+					<p>Potential projects:</p>
+					<ul>
+						<li>Map food access and public transportation together.</li>
+						<li>Identify potential community garden locations.</li>
+						<li>Map farmland loss over time.</li>
+						<li>Explore urban agriculture opportunities.</li>
+						<li>Compare agricultural land preservation with development patterns.</li>
+					</ul>
+				</section>
+
+				<section id="portals">
+					<h2>13. New England regional data portals</h2>
+					<p>Don't limit your hackers to Massachusetts. There are some excellent resources across the region. These are the portals I'd bookmark.</p>
+					<table class="projects-table">
+						<thead>
+							<tr><th>State / Region</th><th>Portal</th><th>Description</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>🟢 New England</td><td><a href="https://datacommon.mapc.org/" target="_blank" rel="noopener">MetroBoston DataCommon</a></td><td>Regional demographic, environmental, housing, and planning data</td></tr>
+							<tr><td>🟢 Connecticut</td><td><a href="https://data.ct.gov/" target="_blank" rel="noopener">CT Open Data</a></td><td>Statewide open datasets</td></tr>
+							<tr><td>🟢 Connecticut</td><td><a href="https://portal.ct.gov/deep" target="_blank" rel="noopener">CT DEEP GIS</a></td><td>Environmental and geographic data</td></tr>
+							<tr><td>🟢 Maine</td><td><a href="https://www.maine.gov/geolib/" target="_blank" rel="noopener">Maine Office of GIS</a></td><td>Statewide geospatial datasets</td></tr>
+							<tr><td>🟢 New Hampshire</td><td><a href="https://granit.unh.edu/" target="_blank" rel="noopener">NH GRANIT</a></td><td>Statewide GIS clearinghouse</td></tr>
+							<tr><td>🟢 Rhode Island</td><td><a href="https://www.rigis.org/" target="_blank" rel="noopener">RIGIS</a></td><td>Statewide geospatial data</td></tr>
+							<tr><td>🟢 Vermont</td><td><a href="https://geodata.vermont.gov/" target="_blank" rel="noopener">Vermont Open Geodata Portal</a></td><td>Statewide geospatial data</td></tr>
+						</tbody>
+					</table>
+
+					<h3>MetroBoston DataCommon deserves special attention</h3>
+					<p><a href="https://datacommon.mapc.org/" target="_blank" rel="noopener">MetroBoston DataCommon</a></p>
+					<p>Maintained by the Metropolitan Area Planning Council (MAPC). It covers:</p>
+					<ul>
+						<li>Energy.</li>
+						<li>Environment.</li>
+						<li>Housing.</li>
+						<li>Demographics.</li>
+						<li>Transportation.</li>
+						<li>Land use.</li>
+						<li>Public health.</li>
+						<li>Regional indicators.</li>
+						<li>Climate resilience.</li>
+						<li>Municipal statistics.</li>
+					</ul>
+					<p>This is one of the best places to find datasets that combine environmental and socioeconomic information across Greater Boston.</p>
+				</section>
+
+				<section id="research">
+					<h2>14. New England regional climate &amp; environmental research</h2>
+					<p>These aren't necessarily conventional government open-data portals, but they contain valuable research datasets and tools.</p>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Organization</th><th>What to explore</th><th>Link</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>🟢 Northeast Climate Adaptation Science Center</td><td>Climate adaptation research and data</td><td><a href="https://necasc.umass.edu/" target="_blank" rel="noopener">NE CASC</a></td></tr>
+							<tr><td>🟢 Woods Hole Oceanographic Institution</td><td>Oceanographic research and observations</td><td><a href="https://www.whoi.edu/what-we-do/understand/data/" target="_blank" rel="noopener">WHOI Data Library</a></td></tr>
+							<tr><td>🟢 Gulf of Maine Research Institute</td><td>Marine ecosystem and fisheries research</td><td><a href="https://www.gmri.org/" target="_blank" rel="noopener">GMRI</a></td></tr>
+							<tr><td>🟢 Northeastern Regional Association of Coastal Ocean Observing Systems</td><td>Coastal ocean observations</td><td><a href="https://www.neracoos.org/" target="_blank" rel="noopener">NERACOOS</a></td></tr>
+							<tr><td>🟢 Gulf of Maine Ocean Data Partnership</td><td>Marine spatial data</td><td><a href="https://www.gulfofmaine.org/2/online-resources/" target="_blank" rel="noopener">Gulf of Maine Data Partnership</a></td></tr>
+							<tr><td>UMass Amherst Climate System Research Center</td><td>Climate research</td><td><a href="https://www.umass.edu/csrc/" target="_blank" rel="noopener">UMass CSRC</a></td></tr>
+							<tr><td>New England Forestry Foundation</td><td>Forest conservation and management</td><td><a href="https://newenglandforestry.org/" target="_blank" rel="noopener">NEFF</a></td></tr>
+							<tr><td>Manomet Conservation Sciences</td><td>Coastal and ecological research</td><td><a href="https://www.manomet.org/" target="_blank" rel="noopener">Manomet</a></td></tr>
+							<tr><td>Mass Audubon</td><td>Biodiversity, wildlife, and conservation</td><td><a href="https://www.massaudubon.org/" target="_blank" rel="noopener">Mass Audubon</a></td></tr>
+						</tbody>
+					</table>
+					<p><b>Particularly interesting: NERACOOS.</b></p>
+					<p>This is a regional ocean observing system with real-time and historical information on:</p>
+					<ul>
+						<li>Water temperature.</li>
+						<li>Salinity.</li>
+						<li>Wave height.</li>
+						<li>Wind speed.</li>
+						<li>Ocean currents.</li>
+						<li>Atmospheric conditions.</li>
+						<li>Coastal conditions.</li>
+					</ul>
+					<p>Could support projects around marine ecosystems, coastal resilience, ocean warming, and offshore wind.</p>
+				</section>
+
+				<section id="national">
+					<h2>15. National and global datasets that work particularly well for New England</h2>
+					<p>These are useful when you want to combine local datasets with broader climate models or national statistics.</p>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Dataset</th><th>Description</th><th>Link</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>🟢 NASA Earthdata</td><td>Satellite observations of Earth</td><td><a href="https://www.earthdata.nasa.gov/" target="_blank" rel="noopener">NASA Earthdata</a></td></tr>
+							<tr><td>🟢 NASA POWER</td><td>Solar radiation and meteorological data</td><td><a href="https://power.larc.nasa.gov/" target="_blank" rel="noopener">NASA POWER API</a></td></tr>
+							<tr><td>🟢 Copernicus Climate Data Store</td><td>Climate observations and projections</td><td><a href="https://cds.climate.copernicus.eu/" target="_blank" rel="noopener">Copernicus CDS</a></td></tr>
+							<tr><td>🟢 Google Earth Engine</td><td>Satellite imagery and geospatial analysis</td><td><a href="https://earthengine.google.com/" target="_blank" rel="noopener">Google Earth Engine</a></td></tr>
+							<tr><td>🟢 Global Forest Watch</td><td>Forest cover and deforestation</td><td><a href="https://www.globalforestwatch.org/" target="_blank" rel="noopener">Global Forest Watch</a></td></tr>
+							<tr><td>🟢 Global Carbon Atlas</td><td>Carbon emissions and carbon budgets</td><td><a href="https://globalcarbonatlas.org/" target="_blank" rel="noopener">Global Carbon Atlas</a></td></tr>
+							<tr><td>🟢 Climate TRACE</td><td>Facility-level global GHG emissions estimates</td><td><a href="https://climatetrace.org/data" target="_blank" rel="noopener">Climate TRACE Data</a></td></tr>
+							<tr><td>WorldPop</td><td>Population distribution estimates</td><td><a href="https://www.worldpop.org/" target="_blank" rel="noopener">WorldPop</a></td></tr>
+							<tr><td>OpenStreetMap</td><td>Buildings, roads, infrastructure, land use</td><td><a href="https://overpass-turbo.eu/" target="_blank" rel="noopener">Overpass API</a></td></tr>
+							<tr><td>Global Biodiversity Information Facility</td><td>Species observations</td><td><a href="https://www.gbif.org/developer/summary" target="_blank" rel="noopener">GBIF API</a></td></tr>
+							<tr><td>iNaturalist</td><td>Community biodiversity observations</td><td><a href="https://api.inaturalist.org/v1/docs/" target="_blank" rel="noopener">iNaturalist API</a></td></tr>
+							<tr><td>US Census ACS</td><td>Population, income, housing, demographics</td><td><a href="https://www.census.gov/data/developers/data-sets.html" target="_blank" rel="noopener">Census API</a></td></tr>
+							<tr><td>Microsoft Planetary Computer</td><td>Geospatial and satellite datasets</td><td><a href="https://planetarycomputer.microsoft.com/" target="_blank" rel="noopener">Planetary Computer</a></td></tr>
+						</tbody>
+					</table>
+				</section>
+
+				<section id="shortlist">
+					<h2>My shortlist: 15 datasets I'd actually bring to the hackathon</h2>
+					<p>The directory above is useful as a reference, but I wouldn't expect participants to sift through all of it. If I were organizing your event, these are the datasets I'd put on a curated starter list.</p>
+					<table class="projects-table">
+						<thead>
+							<tr><th>#</th><th>Dataset</th><th>Why it's interesting</th><th>Difficulty</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>1</td><td>Boston Urban Tree Canopy</td><td>Tree equity, urban heat, greening</td><td>Easy</td></tr>
+							<tr><td>2</td><td>Boston GHG Inventory</td><td>Local emissions tracking</td><td>Easy</td></tr>
+							<tr><td>3</td><td>Boston BERDO</td><td>Building decarbonization</td><td>Medium</td></tr>
+							<tr><td>4</td><td>MassGIS Wetlands</td><td>Habitat and development</td><td>Easy</td></tr>
+							<tr><td>5</td><td>NOAA Sea Level Rise</td><td>Coastal flooding</td><td>Easy</td></tr>
+							<tr><td>6</td><td>USGS Streamflow</td><td>Watershed monitoring</td><td>Easy</td></tr>
+							<tr><td>7</td><td>EPA TRI</td><td>Industrial pollution</td><td>Easy</td></tr>
+							<tr><td>8</td><td>EPA EJScreen</td><td>Environmental justice</td><td>Medium</td></tr>
+							<tr><td>9</td><td>ISO-NE Generation Mix</td><td>Renewable energy transition</td><td>Medium</td></tr>
+							<tr><td>10</td><td>Massachusetts Solar Installations</td><td>Renewable adoption</td><td>Medium</td></tr>
+							<tr><td>11</td><td>Boston Parcels + Building Data</td><td>Urban sustainability</td><td>Medium</td></tr>
+							<tr><td>12</td><td>MassGIS Lidar</td><td>Flood modeling and terrain</td><td>Hard</td></tr>
+							<tr><td>13</td><td>NERACOOS</td><td>Ocean and marine ecosystems</td><td>Medium</td></tr>
+							<tr><td>14</td><td>MBTA API</td><td>Sustainable mobility</td><td>Easy</td></tr>
+							<tr><td>15</td><td>iNaturalist / GBIF</td><td>Local biodiversity</td><td>Easy</td></tr>
+						</tbody>
+					</table>
+					<p><small>Difficulty is an informal estimate of how much work it takes to turn the data into something useful, not a rating of data quality.</small></p>
+				</section>
+
+				<section id="concepts">
+					<h2>10 project concepts that could come out of these datasets</h2>
+					<p>These are particularly suitable for a 3-hour climate hackers event: small enough to prototype, but interesting enough to have some real-world relevance.</p>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Project</th><th>Datasets to combine</th><th>What you'd build</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>1. Tree Equity Explorer</td><td>Tree canopy + census demographics</td><td>Identify neighborhoods underserved by urban forestry</td></tr>
+							<tr><td>2. Boston Flood Explorer</td><td>Sea-level rise + parcels + elevation</td><td>Map vulnerable properties and infrastructure</td></tr>
+							<tr><td>3. Grid Watch</td><td>ISO-NE + EIA</td><td>Live renewable generation and electricity demand dashboard</td></tr>
+							<tr><td>4. Solar Rooftop Finder</td><td>Building footprints + solar irradiance</td><td>Identify promising rooftops for solar</td></tr>
+							<tr><td>5. Urban Heat Explorer</td><td>Land cover + tree canopy + weather</td><td>Map potential urban heat hotspots</td></tr>
+							<tr><td>6. Pollution &amp; People</td><td>EPA TRI + census demographics</td><td>Identify communities near industrial pollution sources</td></tr>
+							<tr><td>7. River Health Dashboard</td><td>USGS + EPA water quality + rainfall</td><td>Track local watershed health</td></tr>
+							<tr><td>8. Biodiversity Watch</td><td>iNaturalist + MassGIS BioMap</td><td>Explore species observations and habitat</td></tr>
+							<tr><td>9. Heat Pump Opportunity Map</td><td>Building stock + demographics + heating data</td><td>Identify neighborhoods where electrification could have the greatest impact</td></tr>
+							<tr><td>10. Transit &amp; Climate Equity</td><td>MBTA + census + EPA Smart Location</td><td>Identify underserved areas with limited low-carbon transportation options</td></tr>
+						</tbody>
+					</table>
+				</section>
+
+				<section id="tools">
+					<h2>Bonus: Resources that make the data much easier to work with</h2>
+					<p>For a hackathon, the biggest challenge isn't necessarily finding data. It's getting it into a usable format quickly. These are worth sharing with participants.</p>
+					<table class="projects-table">
+						<thead>
+							<tr><th>Tool</th><th>What it does</th><th>Link</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>QGIS</td><td>Free, open-source GIS software</td><td><a href="https://qgis.org/" target="_blank" rel="noopener">QGIS</a></td></tr>
+							<tr><td>Kepler.gl</td><td>Interactive geospatial visualizations</td><td><a href="https://kepler.gl/" target="_blank" rel="noopener">Kepler.gl</a></td></tr>
+							<tr><td>Observable</td><td>Interactive data visualization</td><td><a href="https://observablehq.com/" target="_blank" rel="noopener">Observable</a></td></tr>
+							<tr><td>DuckDB</td><td>Query CSV, Parquet, and spatial data</td><td><a href="https://duckdb.org/" target="_blank" rel="noopener">DuckDB</a></td></tr>
+							<tr><td>GeoPandas</td><td>Python geospatial data analysis</td><td><a href="https://geopandas.org/" target="_blank" rel="noopener">GeoPandas</a></td></tr>
+							<tr><td>Overpass Turbo</td><td>Query OpenStreetMap data</td><td><a href="https://overpass-turbo.eu/" target="_blank" rel="noopener">Overpass Turbo</a></td></tr>
+							<tr><td>Felt</td><td>Collaborative interactive maps</td><td><a href="https://felt.com/" target="_blank" rel="noopener">Felt</a></td></tr>
+							<tr><td>MapLibre</td><td>Open-source interactive mapping</td><td><a href="https://maplibre.org/" target="_blank" rel="noopener">MapLibre</a></td></tr>
+						</tbody>
+					</table>
+				</section>
+
+				<section id="recommendation">
+					<h2>Recommendation: a Climate Data Starter Pack</h2>
+					<p>Given the local-first, open-ended climate hacking concept, a small <b>Climate Data Starter Pack</b> that participants can browse before and during the event would work well. Suggested structure:</p>
+
+					<h3>1. Local data</h3>
+					<ul>
+						<li>Analyze Boston</li>
+						<li>Cambridge Open Data</li>
+						<li>Somerville Open Data</li>
+						<li>MetroBoston DataCommon</li>
+					</ul>
+
+					<h3>2. Massachusetts data</h3>
+					<ul>
+						<li>MassGIS</li>
+						<li>MassDEP</li>
+						<li>DOER</li>
+						<li>MassCEC</li>
+						<li>MassDOT</li>
+					</ul>
+
+					<h3>3. Regional data</h3>
+					<ul>
+						<li>ISO New England</li>
+						<li>NERACOOS</li>
+						<li>USGS New England</li>
+						<li>NOAA</li>
+						<li>RGGI</li>
+					</ul>
+
+					<h3>4. National data</h3>
+					<ul>
+						<li>EPA</li>
+						<li>EIA</li>
+						<li>NASA</li>
+						<li>USDA</li>
+						<li>US Census</li>
+					</ul>
+
+					<h3>5. Community and research data</h3>
+					<ul>
+						<li>iNaturalist</li>
+						<li>GBIF</li>
+						<li>OpenStreetMap</li>
+						<li>Woods Hole</li>
+						<li>Charles River Watershed Association</li>
+					</ul>
+
+					<p><b>One important distinction:</b> not everything listed above is a genuinely open, directly downloadable dataset. Some sources provide APIs, some offer GIS services, and others primarily publish reports or searchable regulatory records. Participants should check licensing, update frequency, and access requirements before building on a particular source.</p>
+
+					<h3>One more idea: build a searchable climate data catalog</h3>
+					<p>This could become a worthwhile project in its own right. Imagine a simple website where someone can:</p>
+					<ul>
+						<li>Search "Boston urban heat."</li>
+						<li>Filter by geography: Boston, Massachusetts, New England.</li>
+						<li>Filter by topic: energy, water, air, biodiversity, transportation.</li>
+						<li>Filter by format: API, CSV, GeoJSON, shapefile.</li>
+						<li>See a short description of each dataset.</li>
+						<li>Click through to the original source.</li>
+						<li>See example projects that could use it.</li>
+					</ul>
+					<p>You could even build a lightweight JSON catalog and host it on one of your Concourse Codes subdomains.</p>
+					<p><b>The bigger opportunity:</b> Your climate hackers group could maintain this as a shared, continuously growing resource. Every event adds datasets, projects, and potential collaborators to the catalog. That gives the group something tangible to build upon beyond individual hackathon projects.</p>
+				</section>
+			</main>
+		</div>
+
+		<footer><p><a href="https://concourse.codes" target="_blank">&copy; 2026 </a><a href="https://concourse.codes" target="_blank">Concourse Codes</a></p></footer>
+	</div>
+</body>
+</html>

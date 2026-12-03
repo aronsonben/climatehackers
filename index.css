@@ -330,6 +330,27 @@ footer p {
   margin: 0;
 }
 
+.tool-label {
+  font-size: 0.9rem;
+  font-weight: normal;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 24px 0 14px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--blue-light);
+}
+.tool-subhead {
+  font-size: 0.85rem;
+  margin: 20px 0 8px;
+}
+.tool-subhead small {
+  font-size: 0.75rem;
+}
+.small-pov {
+  font-size: 0.7rem;
+  font-style: italic;
+}
+
 @media (min-width: 651px) {
   body::after {
     content: "";

@@ -6,9 +6,10 @@
 	<title>Boston &amp; New England Climate Data Directory | Climate Hackers</title>
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link rel="icon" href="greenleaf_nobkg_md.png" type="image/x-icon" />
+	<link rel="icon" href="LogoNoText.png" type="image/x-icon" />
 	<link href="https://fonts.googleapis.com/css2?family=Amaranth:ital,wght@0,400;0,700;1,400;1,700&family=Oxanium:wght@200..800&family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="index.css">
+	<script async src="sidebar.js"></script>
 	<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NVRKR2H4"></script>
 	<script>
 		window.dataLayer = window.dataLayer || [];
@@ -26,7 +27,7 @@
 		<div class="layout">
 			<nav class="sidebar" aria-label="Climate data directory">
 				<ul>
-					<li><a href="hack01.html">Back to Hack 001</a></li>
+					<li><a href="hack01.html">&larr; Back to Hack 001</a></li>
 					<li><a href="#legend">Legend</a></li>
 					<li><a href="#boston">1. Boston</a></li>
 					<li><a href="#massgis">2. Massachusetts GIS</a></li>
@@ -47,6 +48,7 @@
 					<li><a href="#concepts">Project concepts</a></li>
 					<li><a href="#tools">Tools</a></li>
 					<li><a href="#recommendation">Recommendation</a></li>
+					<li><a href="#bens-conclusion">Ben's Conclusion</a></li>
 				</ul>
 			</nav>
 
@@ -55,9 +57,7 @@
 					<img src="/greenleaf_nobkg_md.png" alt="">
 					The Boston &amp; New England Climate Data Directory
 				</h1>
-				<p><em>An <b>AI-aided</b> collection of open datasets, APIs, GIS layers, and public data sources for climate hackers.</em></p>
-				<p>There is a <em>lot</em> of interesting data available in Massachusetts and New England. Enough to support projects in energy, environmental justice, urban planning, biodiversity, public infrastructure, transportation, water systems, and climate resilience.</p>
-				<p>For your hackathon, approach this as a collection of potential building blocks for small, achievable projects rather than just a directory of environmental statistics.</p>
+				<p><em>An <b>AI-aided*</b> collection of open datasets, APIs, GIS layers, and public data sources for climate hackers.</em></p>
 				<p>It is organized into 15 categories, prioritizing:</p>
 				<ul>
 					<li>Boston and Greater Boston datasets.</li>
@@ -67,7 +67,12 @@
 					<li>APIs and programmatic access where available.</li>
 					<li>Data that could support interesting applications, visualizations, maps, or community tools.</li>
 				</ul>
-
+				<div class="small-pov" title="what does 'AI-assisted' mean?">
+					<details>
+						<summary>"AI-assisted"?</summary>
+						<p>I asked ChatGPT to give me a full list of all open source datasets related to climate and the environment pertaining to Boston and New England. This means that some links may not work, or you may see text formatted as if in an AI reply. I've done my best to remove those artifacts where necessary. -Ben</p>
+					</details>
+				</div>
 				<section id="legend">
 					<h2>Legend</h2>
 					<ul>
@@ -80,7 +85,7 @@
 
 				<section id="boston">
 					<h2>1. Boston-specific climate &amp; environmental data</h2>
-					<p>Start here. These are some of the most immediately useful datasets for projects focused on Boston.</p>
+					<p>These are some of the most immediately useful datasets for projects focused on Boston.</p>
 
 					<h3>City of Boston — Analyze Boston</h3>
 					<p><a href="https://data.boston.gov/" target="_blank" rel="noopener">Analyze Boston Open Data Portal</a></p>
@@ -168,7 +173,7 @@
 
 				<section id="massgis">
 					<h2>2. Massachusetts environmental &amp; GIS datasets</h2>
-					<p>This is probably the single most valuable category for your event.</p>
+					<p>A (common)wealth of data sources. ;)</p>
 
 					<h3>MassGIS — Massachusetts Geospatial Data</h3>
 					<p><a href="https://gis.data.mass.gov/" target="_blank" rel="noopener">MassGIS Data Hub</a></p>
@@ -297,7 +302,7 @@
 
 					<h3>ISO New England — Electricity Grid Data</h3>
 					<p><a href="https://www.iso-ne.com/isoexpress/" target="_blank" rel="noopener">ISO New England</a></p>
-					<p>One of the most interesting resources for an energy-focused hackathon. ISO-NE operates the regional electricity grid. Its data can help you understand how electricity is generated, consumed, priced, and distributed throughout New England.</p>
+					<p>One of the most interesting resources for an energy-focused hackathon. ISO-NE operates the regional electricity grid. Its data can help understand how electricity is generated, consumed, priced, and distributed throughout New England.</p>
 					<p>Explore:</p>
 					<table class="projects-table">
 						<thead>
@@ -485,7 +490,7 @@
 
 					<h3>USGS Water Data</h3>
 					<p><a href="https://api.waterdata.usgs.gov/" target="_blank" rel="noopener">USGS Water Data APIs</a></p>
-					<p>One of my favorite resources for a hackathon. USGS operates hundreds of real-time monitoring stations throughout New England. Available measurements include:</p>
+					<p>USGS operates hundreds of real-time monitoring stations throughout New England. Available measurements include:</p>
 					<ul>
 						<li>Streamflow.</li>
 						<li>Water levels.</li>
@@ -693,7 +698,7 @@
 
 				<section id="portals">
 					<h2>13. New England regional data portals</h2>
-					<p>Don't limit your hackers to Massachusetts. There are some excellent resources across the region. These are the portals I'd bookmark.</p>
+					<p>There are some excellent resources across the region. Check out some of these portals.</p>
 					<table class="projects-table">
 						<thead>
 							<tr><th>State / Region</th><th>Portal</th><th>Description</th></tr>
@@ -786,8 +791,8 @@
 				</section>
 
 				<section id="shortlist">
-					<h2>My shortlist: 15 datasets I'd actually bring to the hackathon</h2>
-					<p>The directory above is useful as a reference, but I wouldn't expect participants to sift through all of it. If I were organizing your event, these are the datasets I'd put on a curated starter list.</p>
+					<h2>A Shortlist: Top 15 Datasets</h2>
+					<p>Start here with a curated list of the top 15 datasets, per ChatGPT's recommendations. <span class="small-pov">(I wonder why? (for real)).</span></p>
 					<table class="projects-table">
 						<thead>
 							<tr><th>#</th><th>Dataset</th><th>Why it's interesting</th><th>Difficulty</th></tr>
@@ -814,8 +819,8 @@
 				</section>
 
 				<section id="concepts">
-					<h2>10 project concepts that could come out of these datasets</h2>
-					<p>These are particularly suitable for a 3-hour climate hackers event: small enough to prototype, but interesting enough to have some real-world relevance.</p>
+					<h2>10 Possible Project Concepts</h2>
+					<p>ChatGPT decided that these were particularly suitable for a 3-hour climate hackers event: small enough to prototype, but interesting enough to have some real-world relevance. <b>What do you think?</b></p>
 					<table class="projects-table">
 						<thead>
 							<tr><th>Project</th><th>Datasets to combine</th><th>What you'd build</th></tr>
@@ -919,6 +924,18 @@
 					<p>You could even build a lightweight JSON catalog and host it on one of your Concourse Codes subdomains.</p>
 					<p><b>The bigger opportunity:</b> Your climate hackers group could maintain this as a shared, continuously growing resource. Every event adds datasets, projects, and potential collaborators to the catalog. That gives the group something tangible to build upon beyond individual hackathon projects.</p>
 				</section>
+
+				<section id="bens-conclusion" class="ben">
+					<h2>Ben's Conclusion</h2>
+					<p>So there you have, a partially-edited, AI-assisted list of regional climate-related datasets. A few spare thoughts:</p>
+					<ul>
+						<li><b>This is a great use of AI.</b> Despite the general concern about AI's environmental impact, this is a use case that I think is worth considering as a net-positive benefit that could stand to accelerate climate solutions across the region, country, and globe.</li>
+						<li><b>This would have taken a lot of time by hand.</b> I tried building a set of datasets by hand before this, including sites that already acted as data repositories. Using an LLM, we got this full list, tailored to the region, within minutes, freeing me up to get to work on actual solutions.</li>
+						<li><b>What determines ChatGPT's "preferences"?</b> Several of the conclusion sections above were opinionated takes on the best datasets or project ideas. What makes an AI say that? Something worth exploring.</li>
+					</ul>
+				</section>
+
+				<p><a href="#top">&uarr; Back to top</a></p>
 			</main>
 		</div>
 

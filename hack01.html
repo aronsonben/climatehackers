@@ -6,9 +6,10 @@
 	<title>Climate Hackers 001</title>
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link rel="icon" href="greenleaf_nobkg_md.png" type="image/x-icon" />
+	<link rel="icon" href="LogoNoText.png" type="image/x-icon" />
 	<link href="https://fonts.googleapis.com/css2?family=Amaranth:ital,wght@0,400;0,700;1,400;1,700&family=Oxanium:wght@200..800&family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="index.css">
+	<script async src="sidebar.js"></script>
 	<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NVRKR2H4"></script>
 	<script>
 		window.dataLayer = window.dataLayer || [];
@@ -24,27 +25,31 @@
 		</header>
 
 		<div class="layout">
-			<nav class="sidebar" aria-label="Climate Hackers">
+			<nav class="sidebar hack01" aria-label="Climate Hackers">
 				<ul>
-					<li><a href="/">Home</a></li>
-					<li><a href="#overview">Agenda</a></li>
-          <li><a href="#projects">Projects Overview</a></li>
+					<li><a href="/"><svg class="icon-arrow-left" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg> Home</a></li>
+					<li><a href="#overview">Overview</a></li>
+          <li><a href="#agenda">Agenda</a></li>
+					<li><a href="#projects">Highlighted Projects</a></li>
 					<li><a href="#topics">Topics</a></li>
-					<li><a href="#bcan">BCAN</a></li>
-					<li><a href="#climatesalon">Climate Salon</a></li>
-					<li><a href="#concourse">Other Projects</a></li>
+					<li><a href="#projectsFull">Full Projects</a></li>
 					<li><a href="#community">Get Involved</a></li>
+					<li><a href="#about">About</a></li>
+					<li><a href="#resources">Resources</a></li>
+					<li><a href="climatedata.html">Climate Data Directory</a></li>
 				</ul>
 			</nav>
 
 			<main>
-				<h1 class="main-title amaranth-bold">
-					<img src="/greenleaf_nobkg_md.png" alt=""> 
-					Climate Hackers 001
-				</h1>
-        <p>Welcome to our first hack!</p>
-				<p>This page highlights the topics, projects, ideas & inspirations for our upcoming first hackathon. Projects developed during this meetup will be featured here as well.</p>
-				<p>Haven't signed up yet? <a href="https://luma.com/ohw6q64n"><b>Sign up here!</b></a></p>
+        <div id="overview">
+          <h1 class="main-title amaranth-bold">
+            <img src="/greenleaf_nobkg_md.png" alt=""> 
+            Climate Hackers 001
+          </h1>
+          <p>Welcome to our first hack!</p>
+          <p>This page highlights the topics, projects, ideas & inspirations for our upcoming first hackathon. Projects developed during this meetup will be featured here as well.</p>
+          <p>Haven't signed up yet? <a href="https://luma.com/ohw6q64n"><b>Sign up here!</b></a></p>
+        </div>
 
         <section id="agenda">
 					<h2>Agenda</h2>
@@ -259,9 +264,19 @@
 					<p>Get in touch with us at the links above! We are just starting Climate Hackers and would love to connect. :)</p>
 				</section>
 
+        <div class="section-gap" aria-hidden="true"></div>
+
         <section id="resources">
 					<h2>Resources</h2>
 					<p>Read on for development resources & such.</p>
+
+					<nav id="resources-toc" class="resources-toc" aria-label="Resources contents">
+						<strong>In this section</strong>
+						<ul>
+							<li><a href="#hacking-tools">Hacking Tools</a></li>
+							<li><a href="#datasets">Datasets &amp; Sources</a></li>
+						</ul>
+					</nav>
 
           <div id="hacking-tools">
             <h3>Hacking Tools</h3>

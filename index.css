@@ -93,6 +93,18 @@ a:focus-visible {
   outline: 2px solid var(--blue-dark);
   outline-offset: 3px;
 }
+/* Adds a little icon to indicate the link takes you off-site */
+a[target="_blank"]:not(:has(img))::after {
+  content: "";
+  display: inline-block;
+  width: 0.7em;
+  height: 0.7em;
+  margin-left: 0.25em;
+  vertical-align: baseline;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 4h6v6'/%3E%3Cpath d='M20 4l-10 10'/%3E%3Cpath d='M18 14v6H4V6h6'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 4h6v6'/%3E%3Cpath d='M20 4l-10 10'/%3E%3Cpath d='M18 14v6H4V6h6'/%3E%3C/svg%3E") center / contain no-repeat;
+}
 
 .page {
   max-width: 1100px;
@@ -143,6 +155,7 @@ a:focus-visible {
   grid-template-columns: 200px minmax(0, 1fr);
 }
 
+/** –––– START Sidebar styles –––– **/
 .sidebar {
   padding: 30px 24px;
   background: var(--blue-pale);
@@ -168,17 +181,12 @@ a:focus-visible {
   background: url("greenleaf_nobkg_md.png") center / contain
     no-repeat;
 }
-.page:not(:has(:target)) .sidebar a[href="#first-event"]::before,
-.page:has(#overview:target) .sidebar a[href="#overview"]::before,
-.page:has(#first-event:target) .sidebar a[href="#first-event"]::before,
-.page:has(#who:target) .sidebar a[href="#who"]::before,
-.page:has(#principles:target) .sidebar a[href="#principles"]::before,
-.page:has(#topics:target) .sidebar a[href="#topics"]::before,
-.page:has(#faqs:target) .sidebar a[href="#faqs"]::before,
-.page:has(#community:target) .sidebar a[href="#community"]::before {
+.sidebar a:is([aria-current], :focus-visible)::before {
   width: 1.1em;
   margin-right: 6px;
 }
+/** –––– END Sidebar styles –––– **/
+
 .event-flyer {
   display: block;
   max-width: 100%;
@@ -194,6 +202,17 @@ section h2::before {
   margin-right: 8px;
   vertical-align: -0.2em;
   background: url("earth_nobkg.png") center / contain no-repeat;
+}
+.ben h2::before {
+  content: "";
+  display: inline-block;
+  width: 1.6em;
+  height: 1.6em;
+  vertical-align: -0.45em;
+  background: url("ben_pixel.png") center / contain no-repeat;
+}
+.ben * {
+  color: var(--blue-dark);
 }
 main {
   min-width: 0;
@@ -350,6 +369,73 @@ footer p {
   font-size: 0.7rem;
   font-style: italic;
 }
+.small-pov details {
+  border: none;
+  padding: 5px 0;
+  width: 100%;
+}
+.small-pov details summary:hover {
+  color: #4b9ef9;
+  transition: color ease-in-out linear;
+}
+
+
+/** Little Badges & Misc. Things */
+.li-w-badge {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.small-badge {
+  position: relative;
+  display: inline-block;
+  background-color: hotpink;
+  color: black;
+  font-size: 0.5rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-style: italic;
+  padding: 2px 4px;
+  border-radius: 4px;
+  font-family: monospace;
+  line-height: normal;
+}
+
+.small-badge-border {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+  animation: ants-march 2.5s steps(10, end) infinite;
+}
+
+.small-badge-border rect {
+  x: 1px;
+  y: 1px;
+  width: calc(100% - 2px);
+  height: calc(100% - 2px);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2px;
+  stroke-linecap: round;
+  stroke-dasharray: 0 6;
+  /* animation: small-badge-dots-march 2s steps(4, end) infinite; */
+  animation: march 1s steps(10, end) infinite;
+}
+
+@keyframes ants-march {
+  to {
+    stroke-dashoffset: 16;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .small-badge-border {
+    animation: none;
+  }
+}
 
 @media (min-width: 651px) {
   body::after {
@@ -391,4 +477,28 @@ footer p {
   footer {
     padding: 20px;
   }
+}
+
+.sidebar .icon-arrow-left {
+  vertical-align: -1px;
+}
+
+.section-gap {
+  height: 96px;
+}
+
+.resources-toc {
+  display: inline-block;
+  min-width: 200px;
+  margin: 0 0 16px;
+  padding: 8px 14px;
+  background: var(--blue-light);
+  border: 1px solid var(--blue-medium);
+  font-family: Verdana, sans-serif;
+  font-size: 0.75rem;
+}
+
+.resources-toc ul {
+  margin: 4px 0 0;
+  padding-left: 18px;
 }
